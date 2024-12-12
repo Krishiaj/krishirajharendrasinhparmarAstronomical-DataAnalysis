@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="48B44DA5-D17E-2226-8082-168DF96FF5A6" name="Equipment">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 18:43:03 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Equipment ID" id="B6E01CB5-61F3-4FA3-72E9-463395755BF8">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 18:43:22 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Model" id="984193F2-7527-E634-39ED-8D88C75CAA50">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 18:47:43 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Serial Number" id="3F0FD36D-99D6-564B-C705-9B0A542596BF">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 18:48:13 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Maintenance Schedule" id="277FBDAB-D8ED-BCB4-8557-F4A71D365E87">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 18:49:07 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>16 BYTE</dataTypeSize>
+<ownDataTypeParameters>16 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Facility ID" id="A829B35B-0568-EDCC-6342-51548C523DD3">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 18:49:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8 BYTE</dataTypeSize>
+<ownDataTypeParameters>8 BYTE,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

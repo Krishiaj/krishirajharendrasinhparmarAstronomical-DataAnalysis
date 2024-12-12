@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Facility Equipment FK" directorySegmentName="seg_0" id="431AC4BF-2F90-AB38-1393-E145147AC684">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:02:37 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<targetPk>8639F27E-7F13-5694-F6AF-BEBBD3656CCF</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Equipment ID</nameOnSource>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>48B44DA5-D17E-2226-8082-168DF96FF5A6</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>BC981022-A412-B036-0BC8-CC7417002827</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Health Assessment Trainer FK" directorySegmentName="seg_0" id="626FCF99-DD6D-CF40-FAF9-B0A5795DDBF6">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:43:51 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<sourcePk>26DBEA3F-AE9A-3D9B-AE8E-E755D5103325</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Assessment ID</nameOnSource>
+<nameOnTarget>Assessment ID</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>66F08AC2-5C20-E2CB-192D-2B53774F3111</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B1D346E7-55BA-3172-2D75-652B4ABC996F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

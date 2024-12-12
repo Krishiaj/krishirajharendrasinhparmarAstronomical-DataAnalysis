@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="05754701-4ABF-1ACA-081C-DE52094AD502" containerWithKeyObject="60C24FAC-52E6-AD6B-0619-0BD78EAB9078" localFKIndex="D196F344-20C4-9E39-19B0-0B7551FB3DD1" name="DiscountCode_Membership_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:22 UTC</createdTime>
+<generatorID>777EC24E-8ACA-AE78-1E11-9928EA15B706</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<referredTableLongName>Membership</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>B67D02C5-C0A5-D9D2-F793-F8910141EAF2</referredTableID>
+<keyObject>B349E78F-0316-9B3A-7BF7-AAE2D7DC16AE</keyObject>
+<referredKeyID>B349E78F-0316-9B3A-7BF7-AAE2D7DC16AE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>MembershipID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

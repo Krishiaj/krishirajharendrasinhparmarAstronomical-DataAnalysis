@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A004AECC-2371-B593-BC74-DC73AFCD6133" name="Instructor">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:18:10 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="InstructorID" id="35E83B39-2E46-566C-59F2-F12229EE6516">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:18:27 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="D978D2AB-F88E-3ACC-47B3-4171C6158AC1">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:19:03 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone" id="9CBCA69E-D892-A0AB-B338-E71FCED5941B">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:19:22 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>11</dataTypePrecision>
+<ownDataTypeParameters>,11,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="EmailID" id="A35A1CB4-7089-9707-029E-665D4490C61F">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:19:54 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Specialization" id="5233E14B-7FE4-CD24-8108-202E884D6032">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:20:23 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Class ClassID" id="14038049-9E54-24E6-B05C-0C247DC55BCC">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:53:45 UTC</createdTime>
+<generatorID>813FF6AB-6C64-6E65-AFE9-348DD0D0BB38</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<referedAttribute>DC54BACE-A0CF-E095-3C1D-D1DAF49D7EDB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B685439B-4419-163E-E582-28F3E6342C75" name="Instructor PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:18:52 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>35E83B39-2E46-566C-59F2-F12229EE6516</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

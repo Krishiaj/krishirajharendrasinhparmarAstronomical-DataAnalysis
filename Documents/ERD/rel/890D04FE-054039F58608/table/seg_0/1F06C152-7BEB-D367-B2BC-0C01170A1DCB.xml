@@ -1,0 +1,135 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1F06C152-7BEB-D367-B2BC-0C01170A1DCB" name="Facility">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>BC981022-A412-B036-0BC8-CC7417002827</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Name" id="7BC543D6-FE29-97C0-6F37-1A836C81E9FE">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>AFE9F24A-10EB-C4F4-9278-E20CD3D4E122</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>14 BYTE</dataTypeSize>
+<ownDataTypeParameters>14 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Location" id="A1628390-4FE5-B096-9492-30E24D70852B">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>45CB56F3-C32F-D778-EF88-1FC7B8CA4808</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>14 BYTE</dataTypeSize>
+<ownDataTypeParameters>14 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Facility_ID" id="AB7556E2-1602-BC3E-BB52-C72FC669D630">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary  Key]]></commentInRDBMS>
+<generatorID>E0EC84A8-40D1-A794-50E0-19CE23C49D30</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8 BYTE</dataTypeSize>
+<ownDataTypeParameters>8 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Capacity" id="E2F5559D-7D62-A858-27AC-B9451AADEFB3">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>1E3BE095-3365-B9B3-0581-43A5B5047EFE</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Equipment_Equipment_ID1" id="E8AF21C6-FFE5-F132-B2E0-00B7046766BE">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F7DC6A9E-A452-8362-869B-4D125E68C730" referredColumn="1A110D35-ABFE-3059-914E-793352F57A7D"/>
+</associations>
+</Column>
+<Column name="Class_ClassID" id="15F8960D-0E09-AA28-858E-BAF2BF10B370">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 21:10:37 UTC</createdTime>
+<generatorID>44EA941D-2DD7-9555-1787-728F26011D00</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="005EA823-5952-3581-532B-489276F2ED26" referredColumn="58628DB9-C0B8-E4FD-C71B-0D54AB914236"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="74593D63-D867-D077-0459-D6D50D139F52" name="Facility_PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>8639F27E-7F13-5694-F6AF-BEBBD3656CCF</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB7556E2-1602-BC3E-BB52-C72FC669D630"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="298350E2-8501-1C18-AF7D-19FF0CC55164" name="Facility_Equipment_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>431AC4BF-2F90-AB38-1393-E145147AC684</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E8AF21C6-FFE5-F132-B2E0-00B7046766BE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6662A38B-3C55-3E30-4A03-B3E56920C32E" name="Facility_Guest_Check_ID_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>F01C3B36-1E1C-3345-7924-E3053080738D</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="0B83631A-040D-03D2-9CB2-875524D4B11A" name="Facility_Class_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 21:10:37 UTC</createdTime>
+<generatorID>F0B93283-CE31-5F1E-6BF9-8EF795AE7C77</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15F8960D-0E09-AA28-858E-BAF2BF10B370"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

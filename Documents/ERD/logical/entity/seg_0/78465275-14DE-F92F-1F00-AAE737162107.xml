@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="78465275-14DE-F92F-1F00-AAE737162107" name="Membership">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:12:54 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="MembershipID" id="D1233268-42D3-479A-27D6-351F6BDF356E">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:13:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Type" id="06A73BB3-E8DB-BE14-776F-14B9F5EF41C6">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:13:49 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8 BYTE</dataTypeSize>
+<ownDataTypeParameters>8 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="StartDate" id="8C08E8FF-0FEF-2A97-7EF3-6B813336E85B">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:14:22 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="EndDate" id="290439E5-900D-861F-FD7E-59F172D0AE8E">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:14:43 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Status" id="39DD6D0A-6F4B-72A9-C744-4AD76039592D">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:15:05 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7 BYTE</dataTypeSize>
+<ownDataTypeParameters>7 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DiscountCodeID" id="D8028B9D-0A4C-8262-9DF0-9246B0FC7C1D">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:15:30 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Member MemberID" id="B883EC0D-2944-55CE-4EF7-D675079D6C16">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:18:52 UTC</createdTime>
+<generatorID>9002343A-3902-D680-86A6-1FB952871537</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<referedAttribute>85906C4E-C7D6-AB72-AD6C-BC56A4732D96</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="42F3D5D4-5809-5E84-1D11-F32B2E539DE7" name="Membership PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 17:13:36 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D1233268-42D3-479A-27D6-351F6BDF356E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

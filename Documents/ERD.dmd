@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ERD" id="4F30D5A0-012B-79B6-476D-F05CB226D2DA" version="3.5">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 16:37:55 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>4F30D5A0-012B-79B6-476D-F05CB226D2DA</designId>
+</OSDM_Design>

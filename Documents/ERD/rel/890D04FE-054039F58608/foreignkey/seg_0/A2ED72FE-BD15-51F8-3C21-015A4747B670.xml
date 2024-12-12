@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A2ED72FE-BD15-51F8-3C21-015A4747B670" containerWithKeyObject="2540B16F-179F-40F5-3AFF-FEF9BD639271" localFKIndex="6A9BCD42-FC52-7D15-2027-7CACC808224B" name="Class_Booking_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>02FF233B-F775-7712-3791-DA7909211A93</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<referredTableLongName>Booking</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>B085E2CC-A603-AF74-CC39-F87DEB95F4E3</referredTableID>
+<keyObject>F9459108-7DB0-13A2-82CA-77946775D56F</keyObject>
+<referredKeyID>F9459108-7DB0-13A2-82CA-77946775D56F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Booking_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

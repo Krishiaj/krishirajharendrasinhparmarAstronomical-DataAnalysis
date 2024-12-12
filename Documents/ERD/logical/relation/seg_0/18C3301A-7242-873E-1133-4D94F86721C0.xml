@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Trainer Personal Training Session FK" directorySegmentName="seg_0" id="18C3301A-7242-873E-1133-4D94F86721C0">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:40:02 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<targetPk>26DBEA3F-AE9A-3D9B-AE8E-E755D5103325</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Trainer ID</nameOnSource>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>43302F99-6729-F682-8605-86E410C2B48C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>66F08AC2-5C20-E2CB-192D-2B53774F3111</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

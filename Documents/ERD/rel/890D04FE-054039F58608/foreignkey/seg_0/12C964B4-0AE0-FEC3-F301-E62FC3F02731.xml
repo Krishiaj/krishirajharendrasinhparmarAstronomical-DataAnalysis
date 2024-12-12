@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="12C964B4-0AE0-FEC3-F301-E62FC3F02731" containerWithKeyObject="88530825-C12D-8E6A-9ECF-9CA0B5B130DD" localFKIndex="FC3F2AA5-B5A7-DC82-82A6-B2A8DFF5F5DB" name="Member_ClassAttendence_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:25:21 UTC</createdTime>
+<generatorID>0731B2BA-A856-C7FC-25E6-D519FBFA5315</generatorID>
+<ownerDesignName>ERD</ownerDesignName>
+<referredTableLongName>ClassAttendence</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A6774B6B-01BF-2B2B-072A-CFE75AB74F43</referredTableID>
+<keyObject>B4F95CD7-38D7-613E-0AA6-4B6416E12A26</keyObject>
+<referredKeyID>B4F95CD7-38D7-613E-0AA6-4B6416E12A26</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ClassAttendence_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

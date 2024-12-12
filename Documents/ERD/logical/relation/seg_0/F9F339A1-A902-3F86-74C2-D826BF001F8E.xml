@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Guest Guest Check ID FK" directorySegmentName="seg_0" id="F9F339A1-A902-3F86-74C2-D826BF001F8E">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:04:56 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<sourcePk>1ED5D4ED-7034-D55F-5E1A-5C7A54BC4AB4</sourcePk>
+<targetPk>1978C8DE-F251-CA12-7E8E-2B797E008036</targetPk>
+<identifying>true</identifying>
+<nameOnSource>Guest ID </nameOnSource>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0E2CD37A-F1D7-9285-3327-FFBAEB6955D9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C5473F9F-97C5-8CB0-B019-4552D23F9B9A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

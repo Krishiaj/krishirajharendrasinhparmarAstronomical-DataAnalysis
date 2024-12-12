@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Member ClassAttendence FK" directorySegmentName="seg_0" id="0731B2BA-A856-C7FC-25E6-D519FBFA5315">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:59:41 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<targetPk>127511E1-9CB4-785F-DEDB-16E8D52EAA88</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Member ID</nameOnSource>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>BD3851E0-130B-A8A1-5D0E-27FAE35D76BE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F907EC27-0DE1-3A37-4643-035529486BA1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="DiscountCode Membership FK" directorySegmentName="seg_0" id="777EC24E-8ACA-AE78-1E11-9928EA15B706">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:46:28 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<sourcePk>42F3D5D4-5809-5E84-1D11-F32B2E539DE7</sourcePk>
+<targetPk>6496850A-22CF-04A8-383A-002A849D62AF</targetPk>
+<identifying>false</identifying>
+<nameOnSource>DiscountCodeID</nameOnSource>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>78465275-14DE-F92F-1F00-AAE737162107</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0BE04DAD-BDAD-8AE5-38FA-B5A52D54A05F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

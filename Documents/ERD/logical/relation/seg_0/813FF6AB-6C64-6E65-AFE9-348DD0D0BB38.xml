@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Instructor Class FK" directorySegmentName="seg_0" id="813FF6AB-6C64-6E65-AFE9-348DD0D0BB38">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 19:53:17 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<sourcePk>AAF83C13-A8C2-F2E0-1B94-176B0CC55465</sourcePk>
+<targetPk>B685439B-4419-163E-E582-28F3E6342C75</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Instructor ID </nameOnSource>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A8B69B65-B9B6-81C9-FE30-51E77F988C98</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A004AECC-2371-B593-BC74-DC73AFCD6133</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

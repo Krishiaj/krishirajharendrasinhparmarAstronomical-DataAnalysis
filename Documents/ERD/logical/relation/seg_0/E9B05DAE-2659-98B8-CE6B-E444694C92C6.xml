@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Payment Invoice FK" directorySegmentName="seg_0" id="E9B05DAE-2659-98B8-CE6B-E444694C92C6">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-11 20:20:57 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<engineerTo>
+<item key="890D04FE-CF8B-E9B6-F845-054039F58608" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<targetPk>B4CCF899-26D2-D477-DB84-2CB4F14648A1</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Payment ID</nameOnSource>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>33358113-DEAE-E45B-348B-22F92B8D46FD</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>3600360B-FCC1-1854-5A51-BE949D1358FE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
