@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ACC7ACDD-CFFB-3B29-FA2A-F46908142252" name="Payment">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>8DE8107F-F6D9-AA3C-BEB3-119EBBFEECA3</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PaymentID" id="1B6EFF54-FC14-00F6-7349-CF1C548C3577">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<generatorID>0763CD63-8729-7D6B-5C88-A285DADD53BF</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Total_Amount" id="BA45CCDF-AC06-3960-5F3E-8EA14203D655">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>35149C00-3B81-D07A-549A-4E823998C8E2</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Date" id="15391C3D-B1E7-CC8F-4116-098F8D3B46A6">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>EB2A85EF-85E9-E6ED-C3DD-7B2CEADD6FB1</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PaymentMethod" id="419AFDBC-84B0-E565-9685-C9F53CE26B7B">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>DC1DCA5B-B52A-2933-0E6E-A05CAB62B857</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MembershipID" id="73E8925D-95EA-A1C9-80A4-FA72F681385A">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<generatorID>93BA8115-ABB6-258B-2007-63E1115C15D6</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="905DAF5E-3C18-1CA8-27EB-D23B6CED6AEB" name="Payment_PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>A1F65EEF-629B-0D65-32F1-D5D0015D5883</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B6EFF54-FC14-00F6-7349-CF1C548C3577"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="692D3B63-D03C-3030-E5A6-8D9171AAAC2D" name="Workout Plan">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:35:49 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="WorkoutplanID" id="4C4C5E65-FF02-C7A7-0664-C9879DD07434">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:36:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Date" id="7826DDF0-DB2B-18B5-04DD-7557BD6D041B">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:37:08 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ExerciseDetails" id="C07E3EBC-1614-6F74-DBEF-E788A0D7DF4D">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:37:25 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT040</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Duration" id="5AA6F4D4-9F0F-1A3F-063D-4564E1CE27D7">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:37:49 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MembershipID" id="11DE0940-BB8A-3EE4-D7A9-F859C3660309">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:38:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CD58F25F-445A-9790-9BAF-2BDD96A75994" name="Workout Plan PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:56:06 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4C4C5E65-FF02-C7A7-0664-C9879DD07434</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

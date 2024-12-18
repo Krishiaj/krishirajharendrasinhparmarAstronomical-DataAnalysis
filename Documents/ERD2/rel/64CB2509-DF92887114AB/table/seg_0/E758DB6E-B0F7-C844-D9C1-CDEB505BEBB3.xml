@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E758DB6E-B0F7-C844-D9C1-CDEB505BEBB3" name="HealthAssessment">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>F8B20C71-147A-E095-E231-2939ECD4794D</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="AssessmentID" id="50C1CB2E-8A06-A683-E6FD-3A7268394D12">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<generatorID>043D437E-7B08-C4B0-F601-5F90429FA705</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Weight" id="CB2CC22E-DF8E-6222-AD5A-83DBE1DB9783">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>38CE3C19-01EC-6D18-FE21-BE679FE8741B</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BMI" id="AE6F76CB-6275-871E-A345-A3B1C91ABB3A">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>F039546D-98B0-6670-0C4C-E4219901F4FD</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BodyFat" id="5C3AE897-B49F-B34E-93F3-D2EE8F786D05">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>4A88C983-560A-D061-DB91-8797E614B292</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Date" id="FF1D1FD6-8A49-E0AE-1346-3E522BE741A4">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>87BC9455-531C-8C74-C8F8-BB9CE4586E0C</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MembershipID" id="57AD6C07-A3F8-07BE-635A-B5D7CA0F8BBF">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<generatorID>3B27798C-A070-7ED2-59D0-D86B0C4D1298</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0A17E8DA-61A4-2E5B-27C4-9733C9B75882" name="HealthAssessment_PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>ADB0A18E-CE50-4FD5-9356-3A4F3C94A86C</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="50C1CB2E-8A06-A683-E6FD-3A7268394D12"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

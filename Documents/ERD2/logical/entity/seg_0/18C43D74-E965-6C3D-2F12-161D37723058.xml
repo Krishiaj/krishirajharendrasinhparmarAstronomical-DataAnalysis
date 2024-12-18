@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="18C43D74-E965-6C3D-2F12-161D37723058" name="Class">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:21:59 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ClassID" id="0926D179-A720-1313-170C-D317B735BC40">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:22:16 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name " id="B90C71C7-7FB4-788D-0E64-D403EB9D09D7">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:22:46 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Type" id="71C482F3-F7A9-A772-78D3-F951CDEF7204">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:23:10 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Schedule " id="ED7EDBBF-CC25-ABD0-6E67-A8D9B38C484A">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:23:39 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MaxCapacity" id="4F0D9CD5-261F-E908-333E-561F6553A523">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:24:08 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="InstructorID" id="A93EEE03-F09C-FD81-93D3-C906DFF25C2A">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:24:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TrainerID" id="D33485CB-F1DC-F991-E512-D304BCA5C9A7">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<generatorID>FE0752FA-0B5D-64A1-3A51-FB60A3214BA1</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<referedAttribute>3B7D313C-0824-CD5D-F5C8-3208D83C939D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E8CA19F3-D771-72DD-EE29-A119B9C65BDD" name="Class PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:22:43 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0926D179-A720-1313-170C-D317B735BC40</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

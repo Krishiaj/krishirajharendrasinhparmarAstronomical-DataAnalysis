@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A3ADEF26-AD5B-1E50-E534-C29E1E322564" containerWithKeyObject="5E31E9BA-258B-1BF1-F7CF-6536ABC6E5AB" localFKIndex="AC30A9AA-D5AA-208E-113E-CE4A0F7C7321" name="Member_Workout_Plan_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>FD6C99A7-9C31-D24A-217D-296CEE5DC3CE</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<referredTableLongName>Workout_Plan</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>113F2BB0-0408-A0D1-1EB6-4F69E1EBF53B</referredTableID>
+<keyObject>3EC58616-8258-8EB9-1C5E-586367D0BB45</keyObject>
+<referredKeyID>3EC58616-8258-8EB9-1C5E-586367D0BB45</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>WorkoutplanID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

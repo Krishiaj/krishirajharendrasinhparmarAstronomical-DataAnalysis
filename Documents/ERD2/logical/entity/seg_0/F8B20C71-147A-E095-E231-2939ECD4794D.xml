@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F8B20C71-147A-E095-E231-2939ECD4794D" name="HealthAssessment ">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:27:50 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="AssessmentID" id="043D437E-7B08-C4B0-F601-5F90429FA705">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:28:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Weight " id="38CE3C19-01EC-6D18-FE21-BE679FE8741B">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:28:24 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="BMI" id="F039546D-98B0-6670-0C4C-E4219901F4FD">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:29:14 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="BodyFat " id="4A88C983-560A-D061-DB91-8797E614B292">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:29:30 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Date" id="87BC9455-531C-8C74-C8F8-BB9CE4586E0C">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:30:01 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MembershipID" id="3B27798C-A070-7ED2-59D0-D86B0C4D1298">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:30:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="ADB0A18E-CE50-4FD5-9356-3A4F3C94A86C" name="HealthAssessment PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:55:14 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>043D437E-7B08-C4B0-F601-5F90429FA705</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

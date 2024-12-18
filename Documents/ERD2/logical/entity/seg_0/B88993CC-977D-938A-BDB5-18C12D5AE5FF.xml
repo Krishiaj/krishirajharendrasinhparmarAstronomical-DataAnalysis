@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B88993CC-977D-938A-BDB5-18C12D5AE5FF" name="Equipment ">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:08:39 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="EquipmentID" id="6B549C2D-0936-996F-B3E4-A68362835E89">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:08:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Model " id="A490B5E6-82E6-02BD-108F-11C8AB4436B7">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:09:44 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="SerialNumber" id="4137FAA8-ABB0-4A1A-B254-7DAFE7843CA0">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:10:14 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MaintenanceSchedule" id="7F141FC9-F6CD-9533-871B-441672F8F10F">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:11:13 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="FacilityID" id="25792E09-2D2B-CC77-F183-6AB338F23CBB">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:11:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<ownerDesignName>ERD2</ownerDesignName>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2C2D91AF-707B-B2A9-B905-944DE9D1DCEB" name="Equipment PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 15:09:35 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="64CB2509-8E22-8459-3E16-DF92887114AB" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6B549C2D-0936-996F-B3E4-A68362835E89</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

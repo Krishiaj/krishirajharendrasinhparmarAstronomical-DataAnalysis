@@ -1,0 +1,133 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8AF2475F-9AC1-4722-943B-6650386D7D32" name="Class">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>18C43D74-E965-6C3D-2F12-161D37723058</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ClassID" id="988EE316-1E91-7267-8506-FC7D425B8656">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>0926D179-A720-1313-170C-D317B735BC40</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="3878FDDD-DE30-C905-8E49-14E8BD56F7E7">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>B90C71C7-7FB4-788D-0E64-D403EB9D09D7</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Type" id="FA01DEE6-CDF6-64BA-686F-7AACBADEDC04">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>71C482F3-F7A9-A772-78D3-F951CDEF7204</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Schedule" id="0F55FD45-F3B4-5616-F155-192FC8B3279C">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>ED7EDBBF-CC25-ABD0-6E67-A8D9B38C484A</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MaxCapacity" id="5E6B89B2-FC45-3C79-1A4F-EE602F21A3F6">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>4F0D9CD5-261F-E908-333E-561F6553A523</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="InstructorID" id="ED2DA6E3-F232-232F-628C-A59A2DB0C092">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<generatorID>A93EEE03-F09C-FD81-93D3-C906DFF25C2A</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Trainer_TrainerID" id="13451847-F9EF-DA8C-1CF9-70AA463891C4">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[Foreign Key]]></commentInRDBMS>
+<generatorID>D33485CB-F1DC-F991-E512-D304BCA5C9A7</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9348EA91-DA98-A944-73E5-F71717A97E62" referredColumn="C5DFF905-1FF0-7702-9546-DF603DE3E685"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8818592E-73B0-CF95-0011-FB6F16244A7A" name="Class_PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>E8CA19F3-D771-72DD-EE29-A119B9C65BDD</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="988EE316-1E91-7267-8506-FC7D425B8656"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16A8EC46-8454-7821-14FF-BE7DCCB8E49B" name="Class__IDX">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>FE0752FA-0B5D-64A1-3A51-FB60A3214BA1</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="13451847-F9EF-DA8C-1CF9-70AA463891C4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="03DE9631-FD2C-C657-C85B-96F96D137A0D" name="Class_Trainer_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>FE0752FA-0B5D-64A1-3A51-FB60A3214BA1</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="13451847-F9EF-DA8C-1CF9-70AA463891C4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="508EFBD5-3CB4-B060-A2EB-8A7CB15605D9" containerWithKeyObject="5E31E9BA-258B-1BF1-F7CF-6536ABC6E5AB" localFKIndex="E2EB5C27-DD55-26FD-7FAE-B6CBED06EE82" name="Member_Payment_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-18 00:57:44 UTC</createdTime>
+<generatorID>50F054AB-EA70-E3EB-18F4-51314A4BD19F</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<referredTableLongName>Payment</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>ACC7ACDD-CFFB-3B29-FA2A-F46908142252</referredTableID>
+<keyObject>905DAF5E-3C18-1CA8-27EB-D23B6CED6AEB</keyObject>
+<referredKeyID>905DAF5E-3C18-1CA8-27EB-D23B6CED6AEB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>PaymentID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

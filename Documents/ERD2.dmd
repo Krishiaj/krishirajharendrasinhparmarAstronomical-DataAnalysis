@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ERD2" id="5ACE38D2-A6BA-E9B2-765E-F3F23D0BC862" version="3.5">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 14:44:02 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5ACE38D2-A6BA-E9B2-765E-F3F23D0BC862</designId>
+</OSDM_Design>

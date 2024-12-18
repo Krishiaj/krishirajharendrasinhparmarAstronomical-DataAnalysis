@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1024B327-870D-0B58-6918-0CD30A27594F" name="Facility">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>EE7D4A27-9097-BA77-55AF-81F58472C6B2</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="FacilityID" id="C1CC9EDF-E7A9-B878-4237-F7C668224015">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[Primary Key]]></commentInRDBMS>
+<generatorID>E6EAC417-AF63-0D4B-A12D-9E36A4EE19E7</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="44028E50-27C9-6EAB-9657-9D7612546D7A">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>32C28D05-C636-DE2E-B01B-C291A1D71AA9</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Location" id="3114A04A-651D-9549-FE0C-9DD0136B6A67">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>C1CF8FE1-3B5E-7217-6064-D2A264C9664E</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Equipment_EquipmentID" id="D4A5258F-DD96-9C27-037E-1637607806F1">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>1A966F56-4264-64CD-17BB-9FE376F8BB4E</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C86E795A-97F0-635C-D47A-91B6E42FF3F0" referredColumn="C671A680-D8CA-1522-AAB1-EC8BB913A432"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4DD416B8-899E-D926-4DF7-9A89A4FC0916" name="Facility_PK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>74A46452-E1A7-1CC8-95B4-276C91FD3403</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C1CC9EDF-E7A9-B878-4237-F7C668224015"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="46155A7B-C255-DC5E-A32E-A9A63B37C572" name="Facility__IDX">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<ownerDesignName>ERD2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>3288A47A-FD8D-8BAD-A8F9-A30CAA6E3682</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="D4A5258F-DD96-9C27-037E-1637607806F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F7185DF1-D113-939A-E8B5-DBB4816F3724" name="Facility_Equipment_FK">
+<createdBy>krishirajharendrasinhparmar</createdBy>
+<createdTime>2024-12-17 16:53:53 UTC</createdTime>
+<generatorID>3288A47A-FD8D-8BAD-A8F9-A30CAA6E3682</generatorID>
+<ownerDesignName>ERD2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D4A5258F-DD96-9C27-037E-1637607806F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
